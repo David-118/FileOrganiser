@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="64" height="64" version="1.1" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+  <g>
+    <rect width="200" height="200" style="fill:#999999"/>
+    <rect x="6" y="6" width="188" height="188" style="fill:#ffffff"/>
+  </g>
+  <g id="g0001" style="font-size: 30px; text-anchor: middle; font-family: Noto Sans, Helvetica, sans-serif; fill:#999999;">
+    <text x="100" y="66" id="text0001">Placeholder</text>
+    <text x="100" y="109" id="text0002">App</text>
+    <text x="100" y="152" id="text0003">Icon</text>
+  </g>
+ <metadata>
+  <rdf:RDF>
+   <cc:License rdf:about="http://creativecommons.org/publicdomain/zero/1.0/">
+    <cc:permits rdf:resource="http://creativecommons.org/ns#Reproduction"/>
+    <cc:permits rdf:resource="http://creativecommons.org/ns#Distribution"/>
+    <cc:permits rdf:resource="http://creativecommons.org/ns#DerivativeWorks"/>
+   </cc:License>
+   <cc:Work rdf:about="">
+    <cc:license rdf:resource="http://creativecommons.org/publicdomain/zero/1.0/"/>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+</svg>

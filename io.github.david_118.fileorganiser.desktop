@@ -1,0 +1,12 @@
+#!/usr/bin/env xdg-open
+[Desktop Entry]
+Name=File Organiser
+Comment=Organise your files
+Version=0.0.1
+Exec=fileorganiser
+Icon=io.github.david_118.fileorganiser
+Type=Application
+Terminal=false
+Categories=Qt;KDE;Utility
+X-KDE-FormFactor=desktop;tablet;handset;
+

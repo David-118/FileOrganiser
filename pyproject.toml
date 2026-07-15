@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "io.github.david_118.fileorganiser"
+version = "0.0.1"
+
+[project.readme]
+file = "README.md"
+content-type = "text/markdown"
+
+[project.scripts]
+fileorganiser = "fileorganiser.fileorganiser_app:main"
+
+[tool.setuptools]
+packages = ["fileorganiser"]
+package-dir = {fileorganiser = "src"}
+include-package-data = true
+
+[tool.setuptools.data-files]
+"share/applications" = ["io.github.david_118.fileorganiser.desktop"]
+"share/icons/hicolor/scalable/apps" = ["io.github.david_118.fileorganiser.svg"]
+"share/metainfo" = ["io.github.david_118.fileorganiser.metainfo.xml"]
+
+
+
